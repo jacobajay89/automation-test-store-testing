@@ -1,0 +1,280 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="23" passed="20" failed="3" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-12-31T11:12:32 IST" name="Default suite" finished-at="2025-12-31T11:17:36 IST" duration-ms="304263">
+    <groups>
+    </groups>
+    <test started-at="2025-12-31T11:12:32 IST" name="Default test" finished-at="2025-12-31T11:17:36 IST" duration-ms="304263">
+      <class name="Testcases.Carttest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:Testcases.Carttest@233795b6]" started-at="2025-12-31T11:12:32 IST" name="setup" finished-at="2025-12-31T11:12:33 IST" duration-ms="1628" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyLogin()[pri:1, instance:Testcases.Carttest@233795b6]" started-at="2025-12-31T11:12:33 IST" name="verifyLogin" finished-at="2025-12-31T11:12:41 IST" duration-ms="7669" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyLogin -->
+        <test-method signature="verifyAddToCart()[pri:2, instance:Testcases.Carttest@233795b6]" started-at="2025-12-31T11:12:41 IST" name="verifyAddToCart" finished-at="2025-12-31T11:12:51 IST" duration-ms="9911" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyAddToCart -->
+        <test-method signature="verifyCartItemDisplayed()[pri:3, instance:Testcases.Carttest@233795b6]" started-at="2025-12-31T11:12:51 IST" name="verifyCartItemDisplayed" finished-at="2025-12-31T11:12:51 IST" duration-ms="71" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyCartItemDisplayed -->
+        <test-method signature="verifyQuantityPriceChange()[pri:4, instance:Testcases.Carttest@233795b6]" started-at="2025-12-31T11:12:51 IST" name="verifyQuantityPriceChange" finished-at="2025-12-31T11:12:56 IST" duration-ms="4621" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyQuantityPriceChange -->
+        <test-method signature="verifyRemoveItemFromCart()[pri:5, instance:Testcases.Carttest@233795b6]" started-at="2025-12-31T11:12:56 IST" name="verifyRemoveItemFromCart" finished-at="2025-12-31T11:12:58 IST" duration-ms="2566" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyRemoveItemFromCart -->
+        <test-method is-config="true" signature="quit()[pri:0, instance:Testcases.Carttest@233795b6]" started-at="2025-12-31T11:12:58 IST" name="quit" finished-at="2025-12-31T11:12:58 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- quit -->
+      </class> <!-- Testcases.Carttest -->
+      <class name="Testcases.CheckoutTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:Testcases.CheckoutTest@9d5509a]" started-at="2025-12-31T11:12:58 IST" name="setup" finished-at="2025-12-31T11:12:59 IST" duration-ms="1345" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyLogin()[pri:1, instance:Testcases.CheckoutTest@9d5509a]" started-at="2025-12-31T11:12:59 IST" name="verifyLogin" finished-at="2025-12-31T11:13:25 IST" duration-ms="25154" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyLogin -->
+        <test-method signature="verifyAddProductToCart()[pri:2, instance:Testcases.CheckoutTest@9d5509a]" started-at="2025-12-31T11:13:25 IST" name="verifyAddProductToCart" finished-at="2025-12-31T11:13:34 IST" duration-ms="8903" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyAddProductToCart -->
+        <test-method signature="verifyProceedToCheckout()[pri:3, instance:Testcases.CheckoutTest@9d5509a]" started-at="2025-12-31T11:13:34 IST" name="verifyProceedToCheckout" finished-at="2025-12-31T11:13:37 IST" duration-ms="3077" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyProceedToCheckout -->
+        <test-method signature="verifyCheckoutConfirmPageDetails()[pri:4, instance:Testcases.CheckoutTest@9d5509a]" started-at="2025-12-31T11:13:37 IST" name="verifyCheckoutConfirmPageDetails" finished-at="2025-12-31T11:13:37 IST" duration-ms="87" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyCheckoutConfirmPageDetails -->
+        <test-method signature="verifyConfirmOrder()[pri:5, instance:Testcases.CheckoutTest@9d5509a]" started-at="2025-12-31T11:13:37 IST" name="verifyConfirmOrder" finished-at="2025-12-31T11:13:37 IST" duration-ms="186" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyConfirmOrder -->
+        <test-method is-config="true" signature="quit()[pri:0, instance:Testcases.CheckoutTest@9d5509a]" started-at="2025-12-31T11:13:37 IST" name="quit" finished-at="2025-12-31T11:13:37 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- quit -->
+      </class> <!-- Testcases.CheckoutTest -->
+      <class name="Testcases.ProductListingTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:Testcases.ProductListingTest@179ece50]" started-at="2025-12-31T11:13:37 IST" name="setup" finished-at="2025-12-31T11:13:38 IST" duration-ms="1338" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyProductListingPage()[pri:1, instance:Testcases.ProductListingTest@179ece50]" started-at="2025-12-31T11:13:38 IST" name="verifyProductListingPage" finished-at="2025-12-31T11:15:35 IST" duration-ms="116394" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyProductListingPage -->
+        <test-method signature="verifyProductDetailsPage()[pri:2, instance:Testcases.ProductListingTest@179ece50]" started-at="2025-12-31T11:15:35 IST" name="verifyProductDetailsPage" finished-at="2025-12-31T11:15:37 IST" duration-ms="2835" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyProductDetailsPage -->
+        <test-method signature="verifyQuantityPriceChange()[pri:3, instance:Testcases.ProductListingTest@179ece50]" started-at="2025-12-31T11:15:37 IST" name="verifyQuantityPriceChange" finished-at="2025-12-31T11:15:39 IST" duration-ms="1232" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyQuantityPriceChange -->
+        <test-method signature="verifyAddToCart()[pri:4, instance:Testcases.ProductListingTest@179ece50]" started-at="2025-12-31T11:15:39 IST" name="verifyAddToCart" finished-at="2025-12-31T11:15:43 IST" duration-ms="3828" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyAddToCart -->
+        <test-method signature="verifyAddToWishList()[pri:5, instance:Testcases.ProductListingTest@179ece50]" started-at="2025-12-31T11:15:43 IST" name="verifyAddToWishList" finished-at="2025-12-31T11:15:43 IST" duration-ms="173" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyAddToWishList -->
+        <test-method is-config="true" signature="quit()[pri:0, instance:Testcases.ProductListingTest@179ece50]" started-at="2025-12-31T11:15:43 IST" name="quit" finished-at="2025-12-31T11:15:43 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- quit -->
+      </class> <!-- Testcases.ProductListingTest -->
+      <class name="Testcases.Logintest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:Testcases.Logintest@3cd3e762]" started-at="2025-12-31T11:16:36 IST" name="setup" finished-at="2025-12-31T11:16:38 IST" duration-ms="1538" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="validlogin()[pri:1, instance:Testcases.Logintest@3cd3e762]" started-at="2025-12-31T11:16:38 IST" name="validlogin" finished-at="2025-12-31T11:16:55 IST" duration-ms="16818" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- validlogin -->
+        <test-method signature="invalidlogin()[pri:2, instance:Testcases.Logintest@3cd3e762]" started-at="2025-12-31T11:16:55 IST" name="invalidlogin" finished-at="2025-12-31T11:17:00 IST" duration-ms="5514" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- invalidlogin -->
+        <test-method signature="blanklogin()[pri:3, instance:Testcases.Logintest@3cd3e762]" started-at="2025-12-31T11:17:00 IST" name="blanklogin" finished-at="2025-12-31T11:17:04 IST" duration-ms="4405" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- blanklogin -->
+        <test-method is-config="true" signature="quit()[pri:0, instance:Testcases.Logintest@3cd3e762]" started-at="2025-12-31T11:17:04 IST" name="quit" finished-at="2025-12-31T11:17:04 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- quit -->
+      </class> <!-- Testcases.Logintest -->
+      <class name="Testcases.SearchTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:Testcases.SearchTest@3b0090a4]" started-at="2025-12-31T11:15:43 IST" name="setup" finished-at="2025-12-31T11:15:44 IST" duration-ms="1419" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifySearchWithValidProduct()[pri:1, instance:Testcases.SearchTest@3b0090a4]" started-at="2025-12-31T11:15:44 IST" name="verifySearchWithValidProduct" finished-at="2025-12-31T11:16:14 IST" duration-ms="29767" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifySearchWithValidProduct -->
+        <test-method signature="verifySearchForEyesProduct()[pri:2, instance:Testcases.SearchTest@3b0090a4]" started-at="2025-12-31T11:16:14 IST" name="verifySearchForEyesProduct" finished-at="2025-12-31T11:16:29 IST" duration-ms="15162" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[DEFECT: Search for 'eyes' shows 'No product matches the search criteria' even though eye-related products exist expected [false] but found [true]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: DEFECT: Search for 'eyes' shows 'No product matches the search criteria' even though eye-related products exist expected [false] but found [true]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1590)
+at org.testng.Assert.assertFalse(Assert.java:79)
+at Testcases.SearchTest.verifySearchForEyesProduct(SearchTest.java:39)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifySearchForEyesProduct -->
+        <test-method signature="verifyInvalidSearch()[pri:4, instance:Testcases.SearchTest@3b0090a4]" started-at="2025-12-31T11:16:29 IST" name="verifyInvalidSearch" finished-at="2025-12-31T11:16:36 IST" duration-ms="7079" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[No results message not displayed for invalid search expected [true] but found [false]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: No results message not displayed for invalid search expected [true] but found [false]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1590)
+at org.testng.Assert.assertTrue(Assert.java:57)
+at Testcases.SearchTest.verifyInvalidSearch(SearchTest.java:62)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyInvalidSearch -->
+        <test-method is-config="true" signature="quit()[pri:0, instance:Testcases.SearchTest@3b0090a4]" started-at="2025-12-31T11:16:36 IST" name="quit" finished-at="2025-12-31T11:16:36 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- quit -->
+      </class> <!-- Testcases.SearchTest -->
+      <class name="Testcases.FooterTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:Testcases.FooterTest@1fa121e2]" started-at="2025-12-31T11:17:04 IST" name="setup" finished-at="2025-12-31T11:17:06 IST" duration-ms="1595" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyNewsletterSubscriptionWithValidEmail()[pri:1, instance:Testcases.FooterTest@1fa121e2]" started-at="2025-12-31T11:17:06 IST" name="verifyNewsletterSubscriptionWithValidEmail" finished-at="2025-12-31T11:17:30 IST" duration-ms="23732" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyNewsletterSubscriptionWithValidEmail -->
+        <test-method signature="verifyNewsletterSubscriptionWithInvalidEmail()[pri:2, instance:Testcases.FooterTest@1fa121e2]" started-at="2025-12-31T11:17:30 IST" name="verifyNewsletterSubscriptionWithInvalidEmail" finished-at="2025-12-31T11:17:36 IST" duration-ms="5996" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[DEFECT: Newsletter allows invalid email without validation expected [false] but found [true]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: DEFECT: Newsletter allows invalid email without validation expected [false] but found [true]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1590)
+at org.testng.Assert.assertFalse(Assert.java:79)
+at Testcases.FooterTest.verifyNewsletterSubscriptionWithInvalidEmail(FooterTest.java:54)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyNewsletterSubscriptionWithInvalidEmail -->
+        <test-method is-config="true" signature="quit()[pri:0, instance:Testcases.FooterTest@1fa121e2]" started-at="2025-12-31T11:17:36 IST" name="quit" finished-at="2025-12-31T11:17:36 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- quit -->
+      </class> <!-- Testcases.FooterTest -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
